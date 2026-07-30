@@ -1,0 +1,7 @@
+{
+  "language": "typescript",
+  "framework": "react",
+  "strictMode": true,
+  "maxSuggestions": 10,
+  "severityLevels": ["Critical", "Major", "Minor"]
+}
